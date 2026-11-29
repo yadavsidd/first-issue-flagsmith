@@ -130,7 +130,7 @@ function App() {
       <header className="topbar">
         <a className="brand" href="#top" aria-label="First Issue home"><span className="brand-mark"><span></span><span></span><span></span><span></span></span><span>first<span className="brand-light">issue</span></span></a>
         <nav className="topnav"><a href="#how-it-works">How it works</a><a href="#issues">Explore issues</a><button className="experiment-link" onClick={() => setShowExperiment(true)}><span className="live-dot"></span> The experiment <ArrowDownRight size={14}/></button></nav>
-        <div className="top-actions"><button className="saved-button" onClick={() => setShowSaved(true)}><Bookmark size={15}/><span>Shortlist</span><b>{saved.length}</b></button><a className="github-top" href="https://github.com" target="_blank" rel="noreferrer"><Github size={15}/><span>Open source</span></a><button className="mobile-menu" aria-label="Open menu"><Menu size={20}/></button></div>
+        <div className="top-actions"><button className="saved-button" onClick={() => setShowSaved(true)}><Bookmark size={15}/><span>Shortlist</span><b>{saved.length}</b></button><a className="github-top" href="https://github.com/yadavsidd/first-issue-flagsmith" target="_blank" rel="noreferrer"><Github size={15}/><span>GitHub repo</span></a><button className="mobile-menu" aria-label="Open menu"><Menu size={20}/></button></div>
       </header>
 
       <main id="top">
